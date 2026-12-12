@@ -19,5 +19,7 @@ button:disabled { cursor:not-allowed; }
 .field:focus { border-color:var(--gold); box-shadow:0 0 0 3px rgba(184,146,74,.14); }
 .field-label { display:block; margin-bottom:8px; font-size:.72rem; font-weight:700; letter-spacing:.045em; color:#4b3d35; }
 .phone-shadow { box-shadow:0 32px 70px rgba(54,40,29,.16),0 8px 20px rgba(54,40,29,.07); }
+.welcome-type { overflow:hidden; white-space:nowrap; animation:welcome-type .72s steps(18,end) .25s both; }
+@keyframes welcome-type { from { clip-path:inset(0 100% 0 0); } to { clip-path:inset(0 0 0 0); } }
 @media (max-width:640px) { .container-page { width:min(100% - 32px, 1160px); } }
 @media (prefers-reduced-motion:reduce) { *,*::before,*::after { scroll-behavior:auto!important; animation-duration:.01ms!important; transition-duration:.01ms!important; } }
